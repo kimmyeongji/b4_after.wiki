@@ -75,10 +75,6 @@
 
 # API 기능 명세
 
-## DATABASE 구조(흐름)
-
-![B4_After (2).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/caa53e35-913c-4eb3-94ac-8e817a8e1e70/B4_After_(2).png)
-
 # 추후 개선 예정인 기능(Github / Issues)
 
 [개선 필요 사항](https://www.notion.so/b05294ca34714aa7b7d4951935d04025)](https://www.notion.so/b05294ca34714aa7b7d4951935d04025)
